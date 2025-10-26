@@ -1,6 +1,10 @@
 # Powershell-Script-Launcher
 A python tool that launches powershell scripts. It can be used for various administration tasks ran from powershell scripts and is built to verify Administrator privileges
 
+This is a templated Program. Check the Supertool Repository for an example of a functional version (Organizational data has been removed and will need updated in the python and 
+powershell scripts used in the example program). 
+
+Instructions on configuration can be found in the comments of the Launcher.py script. 
 
 # GUI PowerShell Application
 
