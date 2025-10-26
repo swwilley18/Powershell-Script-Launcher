@@ -53,9 +53,11 @@ python src/main.py
 
 1. Make sure that the Scripts Folder exists in the same directory as the Python Script
 2. Make sure that the Requirements.txt file exists in the same directory as the Python Script
-3. Install pyInstaller and run it against the Python Script
+3. Install PyInstaller and run it against the Python Script
 4. Find the Scripts folder within the Dist folder and add all of the powershell scripts you defined in the Python Script
 5. After packaging the Script, run the .exe file to launch the program.
+
+Note: Documentation on using PyInstaller can be found here: [PyInstaller](https://pyinstaller.org/en/stable/)
 
 ## Contributing
 
